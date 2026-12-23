@@ -52,13 +52,13 @@ let package = Package(
         ),
 
         // --- Binary Targets (Medium) ---
-        .binaryTarget(name: "IDentityMediumSDK", url: "https://github.com/idmission/ios-sdk-releases/releases/download/medium-11.1.19.2.5/IDentityMediumSDK.zip", checksum: "38ad83c03b8be6e80fdf8fb12754494d3c2e18ad14e17fcc1f6ae41a579ea377"),
-        .binaryTarget(name: "IDCaptureMedium", url: "https://github.com/idmission/ios-sdk-releases/releases/download/medium-11.1.19.2.5/IDCaptureMedium.zip", checksum: "61bd7668ffeaae6fc9c60c5f4c9a2abce38bd87eb31a1a91107612e1b0263fbf"),
-        .binaryTarget(name: "SelfieCaptureMedium", url: "https://github.com/idmission/ios-sdk-releases/releases/download/medium-11.1.19.2.5/SelfieCaptureMedium.zip", checksum: "3997b12d7d2412d3a62183cd5dfd573f0c9ad254b65a0802b407dc24a2efc344"),
-        .binaryTarget(name: "IDentityMediumModels", url: "https://github.com/idmission/ios-sdk-releases/releases/download/medium-11.1.19.2.5/IDentityMediumModels.zip", checksum: "215f15fbdee33a248d7df99df68dee64ad23a56006da633ef26a7bb192ed8774"),
-        .binaryTarget(name: "IDentityMediumNFC", url: "https://github.com/idmission/ios-sdk-releases/releases/download/medium-11.1.19.2.5/IDentityMediumNFC.zip", checksum: "be6d2349a2a55e9742a1bd959b7f029fe2b9479887b021a7471d7cfd74a537f0"),
-        .binaryTarget(name: "SignatureCaptureMedium", url: "https://github.com/idmission/ios-sdk-releases/releases/download/medium-11.1.19.2.5/SignatureCaptureMedium.zip", checksum: "1e8726aa861b6dde4dc3fc993d5e7c53f7c8ff06e70572322747b4985a086ef6"),
-        .binaryTarget(name: "VoiceCaptureMedium", url: "https://github.com/idmission/ios-sdk-releases/releases/download/medium-11.1.19.2.5/VoiceCaptureMedium.zip", checksum: "6e79fa6373f17741bda44b662c8a79d375e52ef8cb4592ae3ce0cf4d6544c6c4"),
-        .binaryTarget(name: "FingerPrintCaptureMedium", url: "https://github.com/idmission/ios-sdk-releases/releases/download/medium-11.1.19.2.5/FingerPrintCaptureMedium.zip", checksum: "f75ef14284dc48bbf9603e2a57a5955cd0e8785b41b47a654389dc0d6c08e4cc")
+        .binaryTarget(name: "IDentityMediumSDK", url: "https://github.com/idmission/ios-sdk-releases/releases/download/medium-11.1.25.2.1/IDentityMediumSDK.zip", checksum: "255cf57d8309497d98b6c9d0812a0b27c7969d40ed72cb33046f031cf834dfed"),
+        .binaryTarget(name: "IDCaptureMedium", url: "https://github.com/idmission/ios-sdk-releases/releases/download/medium-11.1.25.2.1/IDCaptureMedium.zip", checksum: "a6cdca36d18c3b6817edf84410c4c33c4d7a24b9bab30c82e904af69a97756ee"),
+        .binaryTarget(name: "SelfieCaptureMedium", url: "https://github.com/idmission/ios-sdk-releases/releases/download/medium-11.1.25.2.1/SelfieCaptureMedium.zip", checksum: "e968c7abafdef3b715330f8bc61368f47eb846d6d1bd11c5146ef6419aa183b1"),
+        .binaryTarget(name: "IDentityMediumModels", url: "https://github.com/idmission/ios-sdk-releases/releases/download/medium-11.1.25.2.1/IDentityMediumModels.zip", checksum: "85e0061a00bbe96d79d9c425b20adea80185c48eb6480734772aeb45f233b4db"),
+        .binaryTarget(name: "IDentityMediumNFC", url: "https://github.com/idmission/ios-sdk-releases/releases/download/medium-11.1.25.2.1/IDentityMediumNFC.zip", checksum: "37ef864e6ed172336509697a85674c472ad920fd838adf0081946311d257044e"),
+        .binaryTarget(name: "SignatureCaptureMedium", url: "https://github.com/idmission/ios-sdk-releases/releases/download/medium-11.1.25.2.1/SignatureCaptureMedium.zip", checksum: "1beff792db4b915176a1ca50b0faa2df9c2c078736ec1579c49c6028c634c247"),
+        .binaryTarget(name: "VoiceCaptureMedium", url: "https://github.com/idmission/ios-sdk-releases/releases/download/medium-11.1.25.2.1/VoiceCaptureMedium.zip", checksum: "c38aa512fa6caf28e70d8e0f2b83e5061b73ecfe4634ae864aa04617bd7b19d4"),
+        .binaryTarget(name: "FingerPrintCaptureMedium", url: "https://github.com/idmission/ios-sdk-releases/releases/download/medium-11.1.25.2.1/FingerPrintCaptureMedium.zip", checksum: "a5c6fe1a155a54b02ba4585a75fdb7222c3f8786ba78b6b01a335baff9995d2e")
     ]
 )
